@@ -47,3 +47,5 @@ Gráfico de evolução do IMC
 Anna Luiza Pereira Silva
 
 Estudante de Engenharia de Software – PUC Minas
+
+![p](imagem/Calculadora%20IMC.png)
